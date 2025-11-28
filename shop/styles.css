@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #fafafa;
+  color: #111;
+  padding-top: 60px;
+}
+
+/* =============== NAVBAR ================= */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+nav .brand {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+nav .nav-items a {
+  margin-left: 18px;
+  font-size: 14px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+nav .nav-items a:hover {
+  opacity: 1;
+}
+
+/* =============== LAYOUT ================= */
+main {
+  display: flex;
+}
+
+/* Sidebar */
+aside {
+  width: 230px;
+  background: #0f0f0f;
+  color: #fff;
+  height: calc(100vh - 60px);
+  position: fixed;
+  left: 0;
+  top: 60px;
+  padding: 20px;
+  border-right: 1px solid #333;
+}
+
+aside h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+aside section {
+  margin-bottom: 24px;
+}
+
+aside label {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+aside li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+aside button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+aside button:hover {
+  background: #333;
+}
+
+/* =============== MAIN CONTENT ================= */
+.main-content {
+  margin-left: 230px;
+  width: calc(100% - 230px);
+  padding: 25px;
+}
+
+/* Search bar */
+#search-form {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px 14px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#search-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+#search-form button {
+  display: none;
+}
+
+/* =============== Category Filters ================= */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter button {
+  padding: 10px 24px;
+  border: 1px solid #111;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter.active button {
+  background: #111;
+  color: #fff;
+}
+
+/* =================== Sections ================== */
+.main-content section h2 {
+  font-size: 20px;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+/* Grid */
+.items {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+/* =============== PRODUCT CARD ================= */
+.item {
+  width: 240px;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 3px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.item img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.item .row {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.item .colors {
+  display: flex;
+  gap: 5px;
+}
+
+.circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.item button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.item button:hover {
+  background: #222;
+}
+
+/* =============== RESPONSIVE ================= */
+@media (max-width: 768px) {
+  aside {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeShop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">
+        <a href="/">Mohan Clothe Store</a>
+      </div>
+      <div class="nav-items">
+        <a href="#">Home</a>
+        <a href="/login">Login</a>
+        <a href="/signup">Signup</a>
+        <a href="/cart">My Cart</a>
+        <a href="/profile">Profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <aside>
+      <section>
+        <h3>Colors</h3>
+        <fieldset>
+          <legend>Select Colors</legend>
+          <ul>
+            <li><input id="color-red" type="checkbox" name="color" /><label for="color-red">Red</label></li>
+            <li><input id="color-blue" type="checkbox" name="color" /><label for="color-blue">Blue</label></li>
+            <li><input id="color-green" type="checkbox" name="color" /><label for="color-green">Green</label></li>
+            <li><input id="color-black" type="checkbox" name="color" /><label for="color-black">Black</label></li>
+            <li><input id="color-white" type="checkbox" name="color" /><label for="color-white">White</label></li>
+          </ul>
+        </fieldset>
+      </section>
+
+      <section>
+        <h3>Sizes</h3>
+        <fieldset>
+          <legend>Select Sizes</legend>
+          <ul>
+            <li><input id="size-s" type="checkbox" name="size" /><label for="size-s">S</label></li>
+            <li><input id="size-m" type="checkbox" name="size" /><label for="size-m">M</label></li>
+            <li><input id="size-l" type="checkbox" name="size" /><label for="size-l">L</label></li>
+            <li><input id="size-xl" type="checkbox" name="size" /><label for="size-xl">XL</label></li>
+          </ul>
+        </fieldset>
+      </section>
+
+      <section>
+        <h3>Rating</h3>
+        <input type="range" id="rating" min="0" max="5" value="0" list="rating-values" aria-label="Filter by rating" />
+        <datalist id="rating-values">
+          <option value="0" label="0"></option>
+          <option value="1"></option>
+          <option value="2"></option>
+          <option value="3"></option>
+          <option value="4"></option>
+          <option value="5" label="5"></option>
+        </datalist>
+      </section>
+
+      <section>
+        <h3>Price Range</h3>
+        <fieldset>
+          <legend>Select Price Range</legend>
+          <ul>
+            <li><input id="prange-0-25" type="checkbox" name="prange" /><label for="prange-0-25">$0 to $25</label></li>
+            <li><input id="prange-25-50" type="checkbox" name="prange" /><label for="prange-25-50">$25 to $50</label></li>
+            <li><input id="prange-50-100" type="checkbox" name="prange" /><label for="prange-50-100">$50 to $100</label></li>
+            <li><input id="prange-100-on" type="checkbox" name="prange" /><label for="prange-100-on">$100 onwards</label></li>
+          </ul>
+        </fieldset>
+      </section>
+    </aside>
+
+ 
+    <div class="main-content">  
+      <form id="search-form" role="search">
+        <input type="text" id="search" placeholder="Search products..." aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="filters">
+        <div class="filter active"><button type="button">All</button></div>
+        <div class="filter"><button type="button">Mens</button></div>
+        <div class="filter"><button type="button">Womens</button></div>
+        <div class="filter"><button type="button">Jewellery</button></div>
+        <div class="filter"><button type="button">Electronics</button></div>
+      </div>
+
+   
+      <section id="mensClothing">
+        <h2>Men's Clothing</h2>
+        <div class="items"></div>
+      </section>
+
+      <section id="womensClothing">
+        <h2>Women's Clothing</h2>
+        <div class="items"></div>
+      
+
+      </section>
+
+      <section id="jewellery">
+        <h2>Jewellery</h2>
+        <div class="items"></div>
+      </section>
+
+      <section id="electronics">
+        <h2>Electronics</h2>
+        <div class="items"></div>
+      </section>
+
+      
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

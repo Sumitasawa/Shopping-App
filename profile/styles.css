@@ -1,0 +1,47 @@
+/* Write your styles here */
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 10px 20px;
+  color: white;
+}
+
+#nav-bar h3 {
+  margin: 0;
+}
+
+h1{
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.button{
+    width: 30%;
+    background-color: black;
+    color: white;
+    height: 30px;
+    margin-bottom: 30px;
+    margin-left: 11%;
+}
+
+
+.input-group{
+    display: flex;
+    gap:10px;
+    padding: 10px;
+    justify-content: center;
+}
+
+.input{
+width: 80%;
+padding: 10px;
+}

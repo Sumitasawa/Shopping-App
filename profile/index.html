@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Profile</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+<nav id="nav-bar">
+  <h3>Profile</h3>
+</nav>
+
+
+    <h1>My Profile</h1>
+    <p id="welcome-msg"></p>
+    <form id="name-changeform">
+      <div class="input-group">
+        <input type="text" id="fname" placeholder="First Name" class="input">
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="lname" placeholder="Last Name" class="input" >
+      </div>
+
+      <button id="save-info" type="submit" class="button" class="input-group">Save Info</button>
+    </form>
+
+
+    <h1>Edit Password</h1>
+
+    <form id="password-changeform">
+        <div class="input-group">
+          <input type="password" id="old-password" placeholder="Old Password" class="input">
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="New-Password" placeholder="New Password" class="input">
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="Confirm-Password" placeholder="Confirm Password" class="input">
+        </div>
+
+        <button id="change-password" type="submit" class="button">Change Password</button>
+    </form>
+  
+    <button class="button" id="Logout-btn">Logout</button>
+    <script src="script.js"></script>
+  </body>
+</html>
